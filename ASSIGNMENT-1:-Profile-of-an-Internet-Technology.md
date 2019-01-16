@@ -1,7 +1,7 @@
 ### ASSIGNMENT 1 - Write a Profile of an Internet Technology. Due FEBRUARY 12th on your repository :: Weight 15%   
 ### This assignment is due on your own Github Repository. You must create an account, and upload the file by FEBRUARY 12. For instructions on starting your own repository, see our [HOW TO USE GITHUB page.](https://github.com/adefelice/NEW-TECHNOLOGIES-MEDST255-SP2019/wiki/HOW-TO-USE-GITHUB)  
 
-### **Download a PDF of WRITING ASSIGNMENT instructions HERE.
+### **Download a [PDF of WRITING ASSIGNMENT instructions HERE.](https://www.dropbox.com/s/mmqa6873ugvwr1o/WRITING%20ASSIGNMENT%201_Profile%20of%20an%20Internet%20Technology.pdf?dl=0)
 
 **INSTRUCTIONS**: Write a 1000-word profile of the Internet technology you were assigned in class on Feb 6th. Please use only academic and journalistic sources for your research. This is a profile and not a critical analysis. Your profile should:
 * Summarize the technology, describing its purpose and primary application.
