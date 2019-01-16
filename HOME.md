@@ -7,9 +7,9 @@ INFO:
 * Bookmark this website URL for faster access throughout the semester!
 * You will be taught how to make your own repository/wiki pages right on Github, and how to add me as a collaborator.
 
-Here is the Syllabus.
+Here is the [SYLLABUS.](https://www.dropbox.com/s/pfmd6gzrautds20/MEDST255_SP19_Syllabus_DeFelice.pdf?dl=0)
 
-Here is my email again: adefelice.edu@gmail.com
+Here is my email again: [adefelice.edu@gmail.com](adefelice.edu@gmail.com)
 
 Here is the **course schedule**. This indicates the weeks, dates, subjects, and whether we meet "IN CLASS" or "ONLINE". Each week is linked to its corresponding wiki page, where the homework assignments, lecture downloads, assignments due, and other relevant notes can be found:
 
