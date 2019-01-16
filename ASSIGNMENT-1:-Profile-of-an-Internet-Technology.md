@@ -1,5 +1,5 @@
 ### ASSIGNMENT 1 - Write a Profile of an Internet Technology. Due FEBRUARY 12th on your repository :: Weight 15%   
-### This assignment is due on your own Github Repository. You must create an account, and upload the file by FEBRUARY 12. For instructions on starting your own repository, see our HOW TO USE GITHUB page.  
+### This assignment is due on your own Github Repository. You must create an account, and upload the file by FEBRUARY 12. For instructions on starting your own repository, see our [HOW TO USE GITHUB page.](https://github.com/adefelice/NEW-TECHNOLOGIES-MEDST255-SP2019/wiki/HOW-TO-USE-GITHUB)  
 
 ### **Download a PDF of WRITING ASSIGNMENT instructions HERE.
 
