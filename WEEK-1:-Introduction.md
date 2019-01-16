@@ -7,6 +7,6 @@ You can download a PDF of the slides HERE. (Note: when I have audio lectures for
 * Download the syllabus.
 * Respond back to my test email and save me as a contact!
 * Download and Review lecture (from this week “255_WEEK01_INTRO.pdf”) from the above link.
-* Buy the books and begin the first readings. Look at our [wiki page for books here.](https://github.com/adefelice/NEW-TECHNOLOGIES-MEDST255-FA2018/wiki/BOOKS).
+* Buy the books and begin the first readings. Look at our [wiki page for books here.](https://github.com/adefelice/NEW-TECHNOLOGIES-MEDST255-SP2019/wiki/BOOKS).
 * On FEBRUARY 5 you’ll be assigned an internet technology for your first written assignment due FEBRUARY 12th. Don’t miss this class.
 * On FEBRUARY 5 you'll be instructed how to make your own repository on GitHub for uploading and submitting your written work. Another important reason not to miss this class.
