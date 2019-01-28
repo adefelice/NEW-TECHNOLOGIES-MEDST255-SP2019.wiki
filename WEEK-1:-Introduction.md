@@ -1,6 +1,6 @@
 ### This is the wiki page for Week 1 - JANUARY 29th    
 
-You can download a PDF of the slides HERE. (Note: when I have audio lectures for you, they'll be downloadable on the pertaining week's page. See Week 3 as example).
+You can download a PDF of the slides [HERE.](https://www.dropbox.com/s/53u1dn4adlgvw8c/255_WEEK01_INTRO.pdf?dl=0) (Note: when I have audio lectures for you, they'll be downloadable on the pertaining week's page. See Week 3 as example).
 
 **HOMEWORK FOR NEXT WEEK FEBRUARY 5:**
 * Visit our course wiki on Github.
