@@ -13,7 +13,7 @@ Here is my email again: [adefelice.edu@gmail.com](adefelice.edu@gmail.com)
 
 Here is the **course schedule**. This indicates the weeks, dates, subjects, and whether we meet "IN CLASS" or "ONLINE". Each week is linked to its corresponding wiki page, where the homework assignments, lecture downloads, assignments due, and other relevant notes can be found:
 
-WEEK 1 - JANUARY 29 • IN-CLASS • Welcome/Introductory presentation
+[WEEK 1 - JANUARY 29](https://github.com/adefelice/NEW-TECHNOLOGIES-MEDST255-SP2019/wiki/WEEK-1:-Introduction) • IN-CLASS • Welcome/Introductory presentation
 
 WEEK 2 - FEBRUARY 5 • IN-CLASS • Don’t miss this class! Development of the Internet • GitHub Intro & Assign IT's 
 
