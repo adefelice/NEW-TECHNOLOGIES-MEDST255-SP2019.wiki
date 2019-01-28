@@ -15,7 +15,7 @@ Here is the **course schedule**. This indicates the weeks, dates, subjects, and 
 
 [WEEK 1 - JANUARY 29](https://github.com/adefelice/NEW-TECHNOLOGIES-MEDST255-SP2019/wiki/WEEK-1:-Introduction) • IN-CLASS • Welcome/Introductory presentation
 
-WEEK 2 - FEBRUARY 5 • IN-CLASS • Don’t miss this class! Development of the Internet • GitHub Intro & Assign IT's 
+[WEEK 2 - FEBRUARY 5](https://github.com/adefelice/NEW-TECHNOLOGIES-MEDST255-SP2019/wiki/WEEK-2:-Development-of-the-Internet) • IN-CLASS • Don’t miss this class! Development of the Internet • GitHub Intro & Assign IT's 
 
 WEEK 3 - FEBRUARY 12 • ONLINE • Are We Producers or Consumers? • Profile of an Internet Technology is due on your wiki.
 
