@@ -11,4 +11,5 @@ This page will also show the group assignments for presentations after midterm.
 [Mariam Sattar](https://github.com/mariams5/MEDST255_MariamSattar)   
 [Joss Montano](https://github.com/JossMonta/MEDST255_Joss)   
 [Stephanie Park](https://github.com/stephaniedpark/MEDST255_Stephanie)   
-[Maria Luzuriaga](https://github.com/MariaMedst255/Medst255_MariaL)
+[Maria Luzuriaga](https://github.com/MariaMedst255/Medst255_MariaL)   
+[Camille Seaberry](https://github.com/Cseaberry-MEDST255/MEDST255_CamilleS)
