@@ -15,5 +15,6 @@ This page will also show the group assignments for presentations after midterm.
 [Camille Seaberry](https://github.com/Cseaberry-MEDST255/MEDST255_CamilleS)   
 [Aliza Klagsbrun](https://github.com/Alizaklagsbrun/MEDST255_Aliza-Klagsbrun)   
 [Lizbeth Lopez](https://github.com/lisbethlopez/MEDST255_LisbethLopez)   
-[Erin Suhrawardy](https://github.com/erinsuhrawardy/MEDST255_ErinSuhrawardy)
+[Erin Suhrawardy](https://github.com/erinsuhrawardy/MEDST255_ErinSuhrawardy)   
+[Nickolas White](https://github.com/Nwhite7/MEDST255_NickolasWhite)
 
