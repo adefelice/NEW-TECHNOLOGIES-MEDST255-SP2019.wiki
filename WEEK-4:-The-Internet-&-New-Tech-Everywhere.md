@@ -1,6 +1,6 @@
 ### This is the wiki page for Week 4 - February 19th • ONLINE • The Internet & New Tech Everywhere   
 
-You can download a PDF of the slides [HERE.](https://www.dropbox.com/s/pw6xi5tuvqixc97/255_WEEK04_INTERNETEVERYWHERE.pdf?dl=0)
+You can download a PDF of the slides [HERE.](https://www.dropbox.com/s/pw6xi5tuvqixc97/255_WEEK04_INTERNETEVERYWHERE.pdf?dl=0)   
 You can download my audio lecture [HERE.](https://www.dropbox.com/s/cqruho7tborisak/WEEK04_INTERNETEVERYWHERE.mp3?dl=0)
 
 HOMEWORK:   
