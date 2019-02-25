@@ -21,7 +21,7 @@ Here is the **course schedule**. This indicates the weeks, dates, subjects, and 
 
 [WEEK 4 - FEBRUARY 19](https://github.com/adefelice/NEW-TECHNOLOGIES-MEDST255-SP2019/wiki/WEEK-4:-The-Internet-&-New-Tech-Everywhere) • ONLINE • The Internet & New Tech Everywhere 
 
-WEEK 5 - FEBRUARY 26 • ONLINE • Policy    
+[WEEK 5 - FEBRUARY 26](https://github.com/adefelice/NEW-TECHNOLOGIES-MEDST255-SP2019/wiki/WEEK-5:-Policy) • ONLINE • Policy    
 
 WEEK 6 - MARCH 5 • ONLINE • The Internet as Public Sphere
 
