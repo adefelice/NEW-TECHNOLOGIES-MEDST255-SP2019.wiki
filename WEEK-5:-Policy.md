@@ -1,7 +1,7 @@
 ### This is the wiki page for Week 5 - February 26 • ONLINE • Policy
 
-You can download a PDF of the slides HERE.   
-You can download my audio lecture HERE.
+You can download a PDF of the slides [HERE.](https://www.dropbox.com/s/pno6yq6joygn4dg/255_WEEK05_POLICY.pdf?dl=0)   
+You can download my audio lecture [HERE.](https://www.dropbox.com/s/6irsa22lijz7nin/WEEK05_POLICY.mp3?dl=0)
 
 **HOMEWORK**:   
 
