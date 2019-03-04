@@ -1,7 +1,7 @@
 ### This is the wiki page for Week 6 - March 5 • ONLINE • The Internet as Public Sphere
 
-You can download a PDF of the slides HERE.   
-You can download my audio lecture HERE.
+You can download a PDF of the slides [HERE.](https://www.dropbox.com/s/0mgq33hsfm7ye8b/255_WEEK06_INTASPUBLICSPHERE.pdf?dl=0)   
+You can download my audio lecture [HERE.](https://www.dropbox.com/s/j1nnbuudk4rh8sv/WEEK06_INTERNET%20AS%20PUBLIC%20SPHERE.mp3?dl=0)
 
 **HOMEWORK**:
 * READ: Green, Lelia. Chapter 7, “The Public Sphere.” The Internet: An Introduction to New Media.
