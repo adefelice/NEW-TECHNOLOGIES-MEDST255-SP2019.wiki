@@ -23,7 +23,7 @@ Here is the **course schedule**. This indicates the weeks, dates, subjects, and 
 
 [WEEK 5 - FEBRUARY 26](https://github.com/adefelice/NEW-TECHNOLOGIES-MEDST255-SP2019/wiki/WEEK-5:-Policy) • ONLINE • Policy    
 
-WEEK 6 - MARCH 5 • ONLINE • The Internet as Public Sphere
+[WEEK 6 - MARCH 5](https://github.com/adefelice/NEW-TECHNOLOGIES-MEDST255-SP2019/wiki/Week-6:-Internet-as-Public-Sphere) • ONLINE • The Internet as Public Sphere
 
 WEEK 7 - MARCH 12 • IN CLASS • Social Media & MIDTERM REVIEW DONE IN CLASS TODAY
 
