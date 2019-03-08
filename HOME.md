@@ -25,10 +25,9 @@ Here is the **course schedule**. This indicates the weeks, dates, subjects, and 
 
 [WEEK 6 - MARCH 5](https://github.com/adefelice/NEW-TECHNOLOGIES-MEDST255-SP2019/wiki/Week-6:-Internet-as-Public-Sphere) • ONLINE • The Internet as Public Sphere
 
-WEEK 7 - MARCH 12 • IN CLASS • Social Media & MIDTERM REVIEW DONE IN CLASS TODAY
+WEEK 7 - MARCH 12 • IN CLASS • Social Media & MIDTERM OVERVIEW DONE IN CLASS TODAY. TAKE NOTES!
 
-WEEK 8 - MARCH 19 • IN CLASS • MIDTERM We meet in our usual classroom for a sit down final exam   
-HOMEWORK: READ: Siapara, Eugenia. Chapter 7: New Media and Journalism (pages 137-160), Understanding New Media]
+WEEK 8 - MARCH 19 • IN CLASS • MIDTERM We meet in our usual classroom for a sit down final exam. **HOMEWORK**: READ: Siapara, Eugenia. Chapter 7: New Media and Journalism (pages 137-160), Understanding New Media]
 
 WEEK 9 - MARCH 26 • IN CLASS • New Media for Good and for Naught – Ethical challenges for the UX Professional and Beyond 
 
