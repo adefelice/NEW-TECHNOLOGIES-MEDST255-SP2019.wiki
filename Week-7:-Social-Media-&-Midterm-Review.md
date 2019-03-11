@@ -1,6 +1,6 @@
 ### This is the wiki page for Week 7 - MARCH 12 • IN CLASS • Social Media & MIDTERM OVERVIEW DONE IN CLASS TODAY
 
-You can download a PDF of the slides HERE.
+You can download a PDF of the slides HERE.   
 No audio lecture this week.
 
 **HOMEWORK**:
