@@ -1,6 +1,6 @@
 ### ASSIGNMENT 2 is to complete a presentation to be done in class. Weight 15%   
-A PDF download of the presentation instructions is also HERE.   
-A short example showing tips for making your presentation Powerpoint is HERE.
+A PDF download of the instructions is also [HERE.](https://www.dropbox.com/s/dqobupsaol840jc/255_Assignment2-3_GroupPres%26Responses.pdf?dl=0)   
+A short example showing tips for making your presentation Powerpoint is [HERE.](https://www.dropbox.com/s/vb2s7tu263gr6ym/255_ExamplePresentation.pdf?dl=0)
 
 **Weekly Group Presentation Due Dates:**
 
