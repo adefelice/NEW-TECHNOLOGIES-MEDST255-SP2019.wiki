@@ -1,5 +1,7 @@
 ### Extra Credit Assignment: Due on or before MAY 7th @ 6:30pm. Upload this to your repository (the same way you did for the first writing assignment). Title your file !! "Yourname_extracredit". No late submissions will be accepted.
 
+Downloadable document PDF available [HERE.](https://www.dropbox.com/s/1bhr9g02p8xqf5c/255_EXTRA-CREDIT.pdf?dl=0)
+
 This assignment is offered to boost your grade for the midterm exam. Completion + quality of this assignment will add a _**max of 4 points to your midterm exam score. **_  
 
 **Introduction**:
