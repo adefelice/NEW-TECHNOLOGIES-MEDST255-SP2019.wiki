@@ -29,7 +29,7 @@ Here is the **course schedule**. This indicates the weeks, dates, subjects, and 
 
 [WEEK 8 - MARCH 19](https://github.com/adefelice/NEW-TECHNOLOGIES-MEDST255-SP2019/wiki/MIDTERM-EXAM) • IN CLASS • MIDTERM We meet in our usual classroom for a sit down final exam. **HOMEWORK**: READ: Siapara, Eugenia. Chapter 7: New Media and Journalism (pages 137-160), Understanding New Media]
 
-[WEEK 9 - MARCH 26](https://github.com/adefelice/NEW-TECHNOLOGIES-MEDST255-SP2019/wiki/WEEK-9:-New-Media-for-Good-and-for-Naught) • IN CLASS • New Media for Good and for Naught – Ethical challenges for the UX Professional and Beyond 
+[WEEK 9 - MARCH 26](https://www.dropbox.com/s/fptuooinjyq0srh/255_WEEK09_UXD.pdf?dl=0) • IN CLASS • New Media for Good and for Naught – Ethical challenges for the UX Professional and Beyond 
 
 WEEK 10 - APRIL 2 • ONLINE • Art & Technology
 
