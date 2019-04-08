@@ -33,7 +33,7 @@ Here is the **course schedule**. This indicates the weeks, dates, subjects, and 
 
 [WEEK 10 - APRIL 2](https://github.com/adefelice/NEW-TECHNOLOGIES-MEDST255-SP2019/wiki/WEEK-10:-ART-&-TECHNOLOGY) • ONLINE • Art & Technology
 
-WEEK 11 – APRIL 9 • ONLINE • Technology Everyday - Smart homes, DIY and pragmatic programming. Creating applications through coding, micro-processors, and IFTTT
+[WEEk 11 - April 9](https://github.com/adefelice/NEW-TECHNOLOGIES-MEDST255-SP2019/wiki/WEEK-11:-Technology-Everyday) • ONLINE • Technology Everyday - Smart homes, DIY and pragmatic programming. Creating applications through coding, micro-processors, and IFTTT
 
 WEEK 12 – APRIL 16 • IN CLASS • Creative & Future Thinkers (PART 1); GROUPS 1 AND 2 present in class. 
 
