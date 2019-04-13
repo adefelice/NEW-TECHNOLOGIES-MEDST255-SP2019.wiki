@@ -39,7 +39,7 @@ Here is the **course schedule**. This indicates the weeks, dates, subjects, and 
 
 [WEEK 13 – APRIL 23 • SPRING BREAK - NO CLASS SCHEDULED](https://www.youtube.com/watch?v=qREKP9oijWI)
 
-WEEK 14 - APRIL 30 • IN CLASS • New Technologies, Creative & Future Thinkers (PART 2); Conclusions: New Technologies and the future. GROUPS 3 AND 4 present in class. Complete all required readings & lectures by MAY 7! 
+[WEEK 14 - APRIL 30](https://github.com/adefelice/NEW-TECHNOLOGIES-MEDST255-SP2019/wiki/WEEK-13:-CREATIVE-&-FUTURE-THINKERS-(PART-2)-::-GROUP-3-&-4-PRESENTATIONS) • IN CLASS • New Technologies, Creative & Future Thinkers (PART 2); Conclusions: New Technologies and the future. GROUPS 3 AND 4 present in class. Complete all required readings & lectures by MAY 7! 
 
 WEEK 15 - MAY 7 • IN CLASS • Review/Instructions for Final Exam. Take-home Final DISTRIBUTED TONIGHT! You should have all required readings & lectures complete by now. 
 
