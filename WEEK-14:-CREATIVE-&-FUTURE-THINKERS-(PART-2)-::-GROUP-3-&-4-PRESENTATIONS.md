@@ -1,4 +1,4 @@
-# WEEK 13 – April 30 • IN CLASS - Creative & Future Thinkers (part 2)   
+# WEEK 14 – April 30 • IN CLASS - Creative & Future Thinkers (part 2)   
 
 You can download a PDF of the slides HERE.   
 No audio lecture for this week.   
