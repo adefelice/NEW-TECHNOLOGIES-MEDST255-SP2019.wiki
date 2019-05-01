@@ -1,6 +1,6 @@
 # WEEK 12 – April 16 • IN CLASS - Creative & Future Thinkers (part 1)   
 
-You can download a PDF of the slides HERE.   
+You can download a PDF of the slides [HERE.](https://www.dropbox.com/s/a0efez7iapxoj8q/255_WEEK12_CREATIVE-FUTURE-THINKERS_1.pdf?dl=0)   
 No audio lecture for this week.   
 
 * GROUPS 1 AND 2 present in class.
