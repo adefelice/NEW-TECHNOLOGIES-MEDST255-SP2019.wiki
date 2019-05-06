@@ -41,6 +41,6 @@ Here is the **course schedule**. This indicates the weeks, dates, subjects, and 
 
 [WEEK 14 - APRIL 30](https://github.com/adefelice/NEW-TECHNOLOGIES-MEDST255-SP2019/wiki/WEEK-14:-CREATIVE-&-FUTURE-THINKERS-(PART-2)-::-GROUP-3-&-4-PRESENTATIONS) • IN CLASS • New Technologies, Creative & Future Thinkers (PART 2); Conclusions: New Technologies and the future. GROUPS 3 AND 4 present in class. Complete all required readings & lectures by MAY 7! 
 
-WEEK 15 - MAY 7 • IN CLASS • Review/Instructions for Final Exam. Take-home Final DISTRIBUTED TONIGHT! You should have all required readings & lectures complete by now. 
+[WEEK 15 - MAY 7](https://github.com/adefelice/NEW-TECHNOLOGIES-MEDST255-SP2019/wiki/WEEK-15:-FINAL-REVIEW-&-INSTRUCTIONS) • IN CLASS • Review/Instructions for Final Exam. Take-home Final DISTRIBUTED TONIGHT! You should have all required readings & lectures complete by now. 
 
 WEEK 16 - MAY 14 • IN CLASS • Final Exam DUE TODAY at 6:30pm sharp. All students are required to be present and submit their final. Any other post-midterm assignments that haven’t been submitted are due today.
