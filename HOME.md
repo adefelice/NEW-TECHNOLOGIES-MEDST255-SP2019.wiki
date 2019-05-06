@@ -43,4 +43,4 @@ Here is the **course schedule**. This indicates the weeks, dates, subjects, and 
 
 [WEEK 15 - MAY 7](https://github.com/adefelice/NEW-TECHNOLOGIES-MEDST255-SP2019/wiki/WEEK-15:-FINAL-REVIEW-&-INSTRUCTIONS) • IN CLASS • Review/Instructions for Final Exam. Take-home Final DISTRIBUTED TONIGHT! You should have all required readings & lectures complete by now. 
 
-WEEK 16 - MAY 14 • IN CLASS • Final Exam DUE TODAY at 6:30pm sharp. All students are required to be present and submit their final. Any other post-midterm assignments that haven’t been submitted are due today.
+[WEEK 16 - MAY 14](https://github.com/adefelice/NEW-TECHNOLOGIES-MEDST255-SP2019/wiki/FINAL-EXAM) • IN CLASS • Final Exam DUE TODAY at 6:30pm sharp. All students are required to be present and submit their final. Any other post-midterm assignments that haven’t been submitted are due today.
