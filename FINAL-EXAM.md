@@ -1,6 +1,6 @@
 # New Technologies FINAL EXAM: DUE MAY 14th (last day of class) Weight: 25%
 
-## You can download the final exam HERE.
+## You can download the final exam [HERE.](https://www.dropbox.com/s/msmyf9eifhwotej/255_FINAL-EXAM.docx?dl=0)
 ### A pdf of the following instructions are available for download HERE.
 
 ### I. Submission instructions [please read everything carefully]:
