@@ -1,6 +1,7 @@
 ## This is the wiki page for Week 9 - MARCH 26 • IN CLASS • New Media for Good and for Naught – Ethical challenges for the UX Professional and Beyond
 
-You can download a PDF of the slides HERE.
+You can download a PDF of the slides [HERE.](https://www.dropbox.com/s/fptuooinjyq0srh/255_WEEK09_UXD.pdf?dl=0)   
+No audio lecture this week.
 
 **HOMEWORK**:   
 * READ: Siapara, Eugenia. Chapter 9: New Media & Identity (pages 185-206), Understanding New Media.
